@@ -96,6 +96,10 @@ The proxy selects the upstream model via environment variables (`LLM_BASE_URL`, 
 | `docs/screenshots/appointment-week.png` | Appointments tab, week view |
 | `docs/screenshots/guidance-live-activity.png` | Lock screen Live Activity while guiding: walk → wait → board → alight → arrive |
 
+## Code excerpt
+
+A curated, unmodified excerpt of the private `JitaCore` engine (recommendation logic, boarding rules, and the model-slot validators) is in [core-excerpt/](core-excerpt/). It may not build standalone; see its README.
+
 ## Contact
 
 - X (DM): [@exifio](https://x.com/exifio)
@@ -196,6 +200,10 @@ iPhone 앱 (SwiftUI)
 | `docs/screenshots/answer-recommendation.png` | 추천 카드 하나, 노선 칩, **안내 시작** 버튼 |
 | `docs/screenshots/appointment-week.png` | 약속 탭 주 보기 |
 | `docs/screenshots/guidance-live-activity.png` | 안내 중 잠금 화면 Live Activity(걷기 → 대기 → 탑승 → 하차 → 도착) |
+
+## 코드 발췌
+
+비공개 `JitaCore` 엔진의 일부(추천 로직, 탑승 규칙, 모델 자리 검증)를 수정 없이 고른 발췌가 [core-excerpt/](core-excerpt/)에 있습니다. 단독 빌드는 안 될 수 있으니 그 README를 보세요.
 
 ## 문의
 
