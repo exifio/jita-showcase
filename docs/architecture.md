@@ -49,7 +49,7 @@ flowchart TB
   ENV --> LLM
 ```
 
-Solid arrows are the main data path for routing and UI. The dashed line is the **optional remote LLM slot**: the app sends bounded JSON (`openQuestion`, `routeSummary`, `tripQuery`); the proxy returns IDs or parsed fields only. The app still renders text from engine facts and templates.
+Solid arrows are the main data path for routing and UI. The dashed line is the **optional remote LLM slot** (planned; **not wired** in the current app build, including Grok): bounded JSON (`openQuestion`, `routeSummary`, `tripQuery`) in, fact IDs or parsed fields out. The app renders user-visible text from engine facts and templates.
 
 ## Module responsibilities
 
@@ -68,7 +68,7 @@ Solid arrows are the main data path for routing and UI. The dashed line is the *
 | Route and arrival math | JitaCore on device |
 | Question intent (supported iOS) | On-device Foundation Models |
 | Answer numbers and schedules | Engine only; validators reject free-form model numbers |
-| Topic / fact ID choice, route-summary ordering, trip sentence parsing | Optional server LLM via proxy contract |
+| Topic / fact ID choice, route-summary ordering, trip sentence parsing | Optional server LLM via proxy contract (not connected today) |
 | Transit API access | **Planned:** credentials behind a server proxy before public release; the app would call the proxy only |
 
 ## Request flow (typical trip search)
@@ -78,6 +78,6 @@ Solid arrows are the main data path for routing and UI. The dashed line is the *
 3. JitaCore loads Kakao baseline route(s) and snapshots arrivals within call budgets.
 4. Engine builds candidate journeys, compares, selects one recommendation.
 5. Presentation builds cards, timelines, and templated chat answers.
-6. If remote slot is enabled, a follow-up question may call the proxy; response is merged only after validation.
+6. When a remote slot is added later, a follow-up question could call the proxy; the response would be merged only after validation. That path is not enabled in the current build.
 
 Guidance mode adds a location stream **only while guidance is active** to refine stage prompts and alight alerts; that stream is processed on device.
