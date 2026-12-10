@@ -102,7 +102,8 @@ The proxy selects the upstream model via environment variables (`LLM_BASE_URL`, 
 
 - Landing / demo URL: _TBD_
 - Contact: _TBD_
-- X (Twitter): _@handle TBD_
+- X (Twitter): [@exifio](https://x.com/exifio)
+- GitHub: [@exifio](https://github.com/exifio)
 
 ## Further reading in this repo
 
@@ -206,7 +207,8 @@ iPhone 앱 (SwiftUI)
 
 - 랜딩/데모 URL: _미정_
 - 문의: _미정_
-- X: _@아이디 미정_
+- X: [@exifio](https://x.com/exifio)
+- GitHub: [@exifio](https://github.com/exifio)
 
 ## 이 저장소 문서
 
