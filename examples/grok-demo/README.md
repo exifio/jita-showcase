@@ -29,9 +29,32 @@ npx tsx examples/grok-demo/run.ts --dry-run
 
 Requires **Node 18+** (global `fetch`). No `npm install`; `npx tsx` fetches the runner when needed.
 
-## Sample output
+## Dry-run output (not yet run against Grok — no API key)
 
-(to be filled from a real run)
+A live Grok run has **not** been done yet. Nothing below is a model answer—only the HTTP request the script would send when `LLM_MODEL` is set.
+
+```
+{
+  "url": "https://api.x.ai/v1/chat/completions",
+  "body": {
+    "model": "<set LLM_MODEL>",
+    "temperature": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You choose one topic and up to two fact IDs for a transit assistant.\nReply with JSON only. Keys: topic, factIDs.\ntopic must be exactly one string from the topics list in the user message.\nfactIDs must be an array of 0, 1, or 2 strings; each id must appear in facts.\nDo not invent facts, numbers, routes, or free-text answers.\nExample shape: {\"topic\":\"일반\",\"factIDs\":[\"arrival\",\"transfers\"]}"
+      },
+      {
+        "role": "user",
+        "content": "{\"version\":1,\"kind\":\"openQuestion\",\"question\":\"단풍로 정류장에서 12번 말고 환승이 더 적은 길이 있어?\",\"topics\":[\"아이와 함께\",\"짐이 많을 때\",\"천천히 걸을 때\",\"편의점에 들를 때\",\"집에 가는 길\",\"일반\",\"범위 밖\"],\"facts\":[{\"id\":\"arrival\",\"text\":\"별빛시청 방향 도착 예상 · 약 09:12\"},{\"id\":\"transfers\",\"text\":\"환승 1회 · M-3번 → 별빛선 7번\"},{\"id\":\"walk\",\"text\":\"도보 합계 약 11분\"},{\"id\":\"appointment\",\"text\":\"약속까지 여유 약 18분\"},{\"id\":\"nextBus\",\"text\":\"12번 · 단풍로 정류장 · 조회 기준 약 4분 뒤\"}]}"
+      }
+    ]
+  }
+}
+```
 
 ---
 
@@ -64,6 +87,29 @@ npx tsx examples/grok-demo/run.ts --dry-run
 
 **Node 18+** 필요. 의존성 설치 없이 `npx tsx`로 실행합니다.
 
-## 샘플 출력
+## 드라이런 출력 (Grok 실호출 전 — API 키 없음)
 
-(실제 실행 결과로 채울 예정)
+아직 Grok에 **실제로 호출하지 않았습니다.** 아래는 모델 답이 아니라, `LLM_MODEL`을 설정했을 때 보낼 요청 본문만 담습니다.
+
+```
+{
+  "url": "https://api.x.ai/v1/chat/completions",
+  "body": {
+    "model": "<set LLM_MODEL>",
+    "temperature": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You choose one topic and up to two fact IDs for a transit assistant.\nReply with JSON only. Keys: topic, factIDs.\ntopic must be exactly one string from the topics list in the user message.\nfactIDs must be an array of 0, 1, or 2 strings; each id must appear in facts.\nDo not invent facts, numbers, routes, or free-text answers.\nExample shape: {\"topic\":\"일반\",\"factIDs\":[\"arrival\",\"transfers\"]}"
+      },
+      {
+        "role": "user",
+        "content": "{\"version\":1,\"kind\":\"openQuestion\",\"question\":\"단풍로 정류장에서 12번 말고 환승이 더 적은 길이 있어?\",\"topics\":[\"아이와 함께\",\"짐이 많을 때\",\"천천히 걸을 때\",\"편의점에 들를 때\",\"집에 가는 길\",\"일반\",\"범위 밖\"],\"facts\":[{\"id\":\"arrival\",\"text\":\"별빛시청 방향 도착 예상 · 약 09:12\"},{\"id\":\"transfers\",\"text\":\"환승 1회 · M-3번 → 별빛선 7번\"},{\"id\":\"walk\",\"text\":\"도보 합계 약 11분\"},{\"id\":\"appointment\",\"text\":\"약속까지 여유 약 18분\"},{\"id\":\"nextBus\",\"text\":\"12번 · 단풍로 정류장 · 조회 기준 약 4분 뒤\"}]}"
+      }
+    ]
+  }
+}
+```
