@@ -1,6 +1,6 @@
 # Jita (지타)
 
-**English** · [한국어](#지타-지ita)
+**English** · [한국어](#지타-jita)
 
 <table>
   <tr>
@@ -58,18 +58,16 @@ On-device models interpret questions and may phrase answers; **times, routes, an
 
 ## Privacy principles
 
-Aligned with the app’s draft privacy policy (not published yet):
+Privacy principles reflected in the app today:
 
 - **Location** is used to pick origin and nearby stops and for **guidance** (e.g. alight alert). The guidance location stream is compared **on the device**; Jita does not offer automatic location or route sharing to other people.
 - **Route and place APIs** receive what those providers require (e.g. origin/destination coordinates for Kakao transit search; stop IDs for public APIs). **Before public release**, transit API access is planned to sit behind a server proxy so the app talks only to that proxy.
 - **Apple MapKit** loads map tiles; external walking route providers are **off** in v1 — walking times use on-device straight-line estimates unless the user opts into later Apple walking features.
 - Conversations, appointments, and comparison records stay **on device** within documented retention (e.g. chat threads up to seven service days); no login or cloud sync in the current test phase.
 
-Contact email and legal operator lines in the privacy draft are **TBD** before public launch.
-
 ## Grok integration plan
 
-**Today:** the production app does **not** call Grok or any remote generative API for answers. Question understanding uses **on-device Foundation Models** on supported hardware, with rule-based fallbacks. Numeric answers are composed from engine facts and templates.
+**Today:** the current app build does **not** call Grok, the showcase proxy, or any other remote generative API for answers. Question understanding uses **on-device Foundation Models** on supported hardware, with rule-based fallbacks. Numeric answers are composed from engine facts and templates.
 
 **Planned uses of a server LLM** (contract sketched in the private proxy; examples in `examples/proxy/`):
 
@@ -98,11 +96,9 @@ The proxy selects the upstream model via environment variables (`LLM_BASE_URL`, 
 | `docs/screenshots/appointment-week.png` | Appointments tab, week view |
 | `docs/screenshots/guidance-live-activity.png` | Lock screen Live Activity while guiding: walk → wait → board → alight → arrive |
 
-## Links (founder to complete)
+## Contact
 
-- Landing / demo URL: _TBD_
-- Contact: _TBD_
-- X (Twitter): [@exifio](https://x.com/exifio)
+- X (DM): [@exifio](https://x.com/exifio)
 - GitHub: [@exifio](https://github.com/exifio)
 
 ## Further reading in this repo
@@ -163,18 +159,16 @@ iPhone 앱 (SwiftUI)
 
 ## 개인정보 원칙
 
-앱의 개인정보 처리방침 초안(미공개) 기준:
+앱에 반영 중인 개인정보 원칙:
 
 - **위치**는 출발·근처 정류장·**안내**(하차 판단 등)에 쓰이며, 안내용 위치 스트림은 **기기 안**에서 비교합니다. 상대방에게 위치·경로·도착을 **자동 공유하지 않습니다**.
 - 경로·장소 API에는 각 공급자가 요구하는 값(예: 카카오 대중교통의 출발·도착 좌표, 공공 API의 정류장 ID)이 전달됩니다. **공개 출시 전**에는 교통 API 키를 서버 프록시 뒤로 옮기는 것이 계획입니다.
 - **MapKit** 지도 타일; v1 외부 도보 API는 **끔** — 도보는 기기 안 추정 위주.
 - 대화·약속·기록은 **기기 저장**(대화는 서비스일 기준 보관 등); 현재 테스트 단계에 로그인·서버 동기화 없음.
 
-문의 이메일·운영자 표기는 공개 전 확정 예정입니다.
-
 ## Grok 연동 계획
 
-**현재:** 출시 경로 앱이 Grok이나 원격 생성 API를 **실제로 호출하지 않습니다**. 질문 이해는 지원 기기의 **Foundation Models**, 미지원은 규칙형입니다. 답 숫자는 엔진·템플릿입니다.
+**현재:** 지금 빌드는 Grok, 이 저장소의 프록시 예시, 그 밖의 원격 생성 API를 **실제로 호출하지 않습니다**. 질문 이해는 지원 기기의 **Foundation Models**, 미지원은 규칙형입니다. 답 숫자는 엔진·템플릿입니다.
 
 **프록시에서 쓰려는 LLM 역할** (`examples/proxy/`에 계약 예시):
 
@@ -203,11 +197,9 @@ iPhone 앱 (SwiftUI)
 | `docs/screenshots/appointment-week.png` | 약속 탭 주 보기 |
 | `docs/screenshots/guidance-live-activity.png` | 안내 중 잠금 화면 Live Activity(걷기 → 대기 → 탑승 → 하차 → 도착) |
 
-## 링크 (창업자 작성)
+## 문의
 
-- 랜딩/데모 URL: _미정_
-- 문의: _미정_
-- X: [@exifio](https://x.com/exifio)
+- X DM: [@exifio](https://x.com/exifio)
 - GitHub: [@exifio](https://github.com/exifio)
 
 ## 이 저장소 문서
