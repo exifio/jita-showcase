@@ -69,6 +69,8 @@ Privacy principles reflected in the app today:
 
 **Today:** the current app build does **not** call Grok, the showcase proxy, or any other remote generative API for answers. Question understanding uses **on-device Foundation Models** on supported hardware, with rule-based fallbacks. Numeric answers are composed from engine facts and templates.
 
+A runnable **[`openQuestion` demo](examples/grok-demo/)** calls an OpenAI-compatible endpoint (e.g. Grok) from your terminal; **the iOS app still does not call Grok.**
+
 **Planned uses of a server LLM** (contract sketched in the private proxy; examples in `examples/proxy/`):
 
 | Kind | Role of the model |
@@ -85,6 +87,7 @@ The proxy selects the upstream model via environment variables (`LLM_BASE_URL`, 
 
 - **Solo developer** project; **real iPhone** testing in progress (no external testers or App Store listing yet).
 - **Application source** lives in a **private** repository; this repo is the **public showcase** only.
+- This showcase repository was created on **2026-12-10**; development history (commits, decisions, tests) lives in the **private app repository**.
 - Core product hypotheses are still under validation.
 
 ## Screenshots
@@ -174,6 +177,8 @@ iPhone 앱 (SwiftUI)
 
 **현재:** 지금 빌드는 Grok, 이 저장소의 프록시 예시, 그 밖의 원격 생성 API를 **실제로 호출하지 않습니다**. 질문 이해는 지원 기기의 **Foundation Models**, 미지원은 규칙형입니다. 답 숫자는 엔진·템플릿입니다.
 
+터미널에서 돌리는 **[`openQuestion` 데모](examples/grok-demo/)** 로 OpenAI 호환 API(예: Grok)를 시험할 수 있습니다. **iOS 앱은 여전히 Grok을 호출하지 않습니다.**
+
 **프록시에서 쓰려는 LLM 역할** (`examples/proxy/`에 계약 예시):
 
 | kind | 모델이 하는 일 |
@@ -190,6 +195,7 @@ iPhone 앱 (SwiftUI)
 
 - **개인 개발** 중, **iPhone 실기기** 테스트 중.
 - **앱 소스**는 **비공개** 저장소, 이 저장소는 **공개 소개용**만 담습니다.
+- 이 소개 저장소는 **2026-12-10**에 만들었고, 개발 이력(커밋·결정·테스트)은 **비공개 앱 저장소**에 있습니다.
 - 제품 가설은 아직 검증 중입니다.
 
 ## 스크린샷
