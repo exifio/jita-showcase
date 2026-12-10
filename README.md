@@ -2,9 +2,14 @@
 
 **English** · [한국어](#지타-지ita)
 
-![Home (placeholder)](docs/screenshots/home-chat.png)
-
-> Screenshots are placeholders until images are added under `docs/screenshots/`. See [Screenshots](#screenshots) for file names.
+<table>
+  <tr>
+    <td><img src="docs/screenshots/home-chat.png" width="200" alt="Chat home" /></td>
+    <td><img src="docs/screenshots/answer-recommendation.png" width="200" alt="Recommendation" /></td>
+    <td><img src="docs/screenshots/appointment-week.png" width="200" alt="Appointments week" /></td>
+    <td><img src="docs/screenshots/guidance-live-activity.png" width="200" alt="Live Activity" /></td>
+  </tr>
+</table>
 
 ## One line
 
@@ -86,15 +91,12 @@ The proxy selects the upstream model via environment variables (`LLM_BASE_URL`, 
 
 ## Screenshots
 
-Add PNGs under `docs/screenshots/` (paths referenced below). Images not included in this commit.
-
-| File | Intended content |
-|------|------------------|
-| `docs/screenshots/home-chat.png` | Chat home with assistant line and nearby stop card |
-| `docs/screenshots/search-chips.png` | Input bar with appointment / home / work / recent chips |
-| `docs/screenshots/answer-recommendation.png` | Single recommendation, timeline, other buses |
-| `docs/screenshots/appointment-week.png` | Appointments tab (week view) |
-| `docs/screenshots/guidance-live-activity.png` | Lock screen / Live Activity during guidance |
+| File | Content |
+|------|---------|
+| `docs/screenshots/home-chat.png` | Chat home: greeting; home, work, and recent-search chips; origin and arrival-time chips in the input bar |
+| `docs/screenshots/answer-recommendation.png` | One recommendation card, route chips, **Start guidance** |
+| `docs/screenshots/appointment-week.png` | Appointments tab, week view |
+| `docs/screenshots/guidance-live-activity.png` | Lock screen Live Activity while guiding: walk → wait → board → alight → arrive |
 
 ## Links (founder to complete)
 
@@ -112,10 +114,6 @@ Add PNGs under `docs/screenshots/` (paths referenced below). Images not included
 # 지타 (Jita)
 
 **한국어** · [English](#jita-지타)
-
-![홈 화면 (자리 표시자)](docs/screenshots/home-chat.png)
-
-> `docs/screenshots/`에 이미지를 넣기 전까지는 자리 표시자입니다. 파일 이름은 [스크린샷](#스크린샷)을 보세요.
 
 ## 한 문장
 
@@ -197,15 +195,12 @@ iPhone 앱 (SwiftUI)
 
 ## 스크린샷
 
-이 커밋에는 이미지 없음. 아래 파일명으로 `docs/screenshots/`에 추가 예정.
-
 | 파일 | 내용 |
 |------|------|
-| `docs/screenshots/home-chat.png` | 채팅 홈·정류장 카드 |
-| `docs/screenshots/search-chips.png` | 입력 막대 칩 |
-| `docs/screenshots/answer-recommendation.png` | 추천·타임라인·다른 버스 |
-| `docs/screenshots/appointment-week.png` | 약속 탭 주간 |
-| `docs/screenshots/guidance-live-activity.png` | 안내 중 Live Activity |
+| `docs/screenshots/home-chat.png` | 채팅 홈: 인사, 입력창의 집·회사·최근 검색 칩, 출발지·도착 시각 칩 |
+| `docs/screenshots/answer-recommendation.png` | 추천 카드 하나, 노선 칩, **안내 시작** 버튼 |
+| `docs/screenshots/appointment-week.png` | 약속 탭 주 보기 |
+| `docs/screenshots/guidance-live-activity.png` | 안내 중 잠금 화면 Live Activity(걷기 → 대기 → 탑승 → 하차 → 도착) |
 
 ## 링크 (창업자 작성)
 
