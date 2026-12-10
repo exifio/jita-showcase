@@ -69,7 +69,7 @@ Solid arrows are the main data path for routing and UI. The dashed line is the *
 | Question intent (supported iOS) | On-device Foundation Models |
 | Answer numbers and schedules | Engine only; validators reject free-form model numbers |
 | Topic / fact ID choice, route-summary ordering, trip sentence parsing | Optional server LLM via proxy contract |
-| API keys for transit (today) | Dev app bundle; **planned** move to proxy before public release |
+| Transit API access | **Planned:** credentials behind a server proxy before public release; the app would call the proxy only |
 
 ## Request flow (typical trip search)
 

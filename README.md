@@ -26,7 +26,7 @@ Based on the current private app build:
 - On-device conversation: question understanding and templated answers grounded in **engine numbers only** (unsupported devices use rule-based flows)
 - Provider baseline route card (e.g. Kakao Map transit) shown **separately** from Jita-calculated suggestions when an experiment branch applies
 
-Items still being validated on real devices include some search flows and full G1/G2 product gates — see **Status**.
+Items still being validated on real devices include some search flows and core product hypotheses — see **Status**.
 
 ## Tech stack
 
@@ -56,7 +56,7 @@ On-device models interpret questions and may phrase answers; **times, routes, an
 Aligned with the app’s draft privacy policy (not published yet):
 
 - **Location** is used to pick origin and nearby stops and for **guidance** (e.g. alight alert). The guidance location stream is compared **on the device**; Jita does not offer automatic location or route sharing to other people.
-- **Route and place APIs** receive what those providers require (e.g. origin/destination coordinates for Kakao transit search; stop IDs for public APIs). API keys currently ship in the dev app; **before public release**, keys are planned to move to a server proxy (D-097).
+- **Route and place APIs** receive what those providers require (e.g. origin/destination coordinates for Kakao transit search; stop IDs for public APIs). **Before public release**, transit API access is planned to sit behind a server proxy so the app talks only to that proxy.
 - **Apple MapKit** loads map tiles; external walking route providers are **off** in v1 — walking times use on-device straight-line estimates unless the user opts into later Apple walking features.
 - Conversations, appointments, and comparison records stay **on device** within documented retention (e.g. chat threads up to seven service days); no login or cloud sync in the current test phase.
 
@@ -82,7 +82,7 @@ The proxy selects the upstream model via environment variables (`LLM_BASE_URL`, 
 
 - **Solo developer** project; **real iPhone** testing in progress (no external testers or App Store listing yet).
 - **Application source** lives in a **private** repository; this repo is the **public showcase** only.
-- Product validation gates (G1/G2) are **not** claimed as passed.
+- Core product hypotheses are still under validation.
 
 ## Screenshots
 
@@ -137,7 +137,7 @@ Add PNGs under `docs/screenshots/` (paths referenced below). Images not included
 - 기기 안 대화: 질문 이해 + **엔진 숫자만** 쓰는 답(미지원 기기는 규칙형)
 - 실험 브랜치: 공급자(예: 카카오맵) 기본 경로 카드를 지타 계산 제안과 **섞지 않고** 표시
 
-G1·G2 등 제품 관문은 **통과했다고 쓰지 않습니다**. 일부 검색·연결 흐름은 실기기 확인이 남아 있습니다.
+제품 가설은 **아직 검증 중**입니다. 일부 검색·연결 흐름은 실기기 확인이 남아 있습니다.
 
 ## 기술 스택
 
@@ -164,10 +164,10 @@ iPhone 앱 (SwiftUI)
 
 ## 개인정보 원칙
 
-초안 [docs/privacy.md](docs/privacy.md) 기준(미공개):
+앱의 개인정보 처리방침 초안(미공개) 기준:
 
 - **위치**는 출발·근처 정류장·**안내**(하차 판단 등)에 쓰이며, 안내용 위치 스트림은 **기기 안**에서 비교합니다. 상대방에게 위치·경로·도착을 **자동 공유하지 않습니다**.
-- 경로·장소 API에는 각 공급자가 요구하는 값(예: 카카오 대중교통의 출발·도착 좌표, 공공 API의 정류장 ID)이 전달됩니다. 개발 단계 키는 앱에 두고, **공개 전** 서버 중계로 옮기는 방향(D-097)입니다.
+- 경로·장소 API에는 각 공급자가 요구하는 값(예: 카카오 대중교통의 출발·도착 좌표, 공공 API의 정류장 ID)이 전달됩니다. **공개 출시 전**에는 교통 API 키를 서버 프록시 뒤로 옮기는 것이 계획입니다.
 - **MapKit** 지도 타일; v1 외부 도보 API는 **끔** — 도보는 기기 안 추정 위주.
 - 대화·약속·기록은 **기기 저장**(대화는 서비스일 기준 보관 등); 현재 테스트 단계에 로그인·서버 동기화 없음.
 
@@ -193,7 +193,7 @@ iPhone 앱 (SwiftUI)
 
 - **개인 개발** 중, **iPhone 실기기** 테스트 중.
 - **앱 소스**는 **비공개** 저장소, 이 저장소는 **공개 소개용**만 담습니다.
-- G1·G2 통과를 주장하지 않습니다.
+- 제품 가설은 아직 검증 중입니다.
 
 ## 스크린샷
 
